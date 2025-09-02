@@ -1,0 +1,190 @@
+[
+  {
+    "id": 1,
+    "title": "Iron Man",
+    "tags": [
+      "ciencia ficcion",
+      "superheroes",
+      "accion",
+      "aventura"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Thor",
+    "tags": [
+      "fantasia",
+      "superheroes",
+      "accion",
+      "Aventura"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Mamma Mia!",
+    "tags": [
+      "musical",
+      "comedia romantica",
+      "comedia"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Jumanji: En la selva",
+    "tags": [
+      "accion",
+      "aventura",
+      "comedia"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "No mires arriba",
+    "tags": [
+      "dramas sociales",
+      "drama",
+      "comedia"
+    ]
+  },
+  {
+    "id": 187057,
+    "title": "title 214616187057",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 183099,
+    "title": "title 214616183099",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 190682,
+    "title": "title 182008190682",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 154253,
+    "title": "title 182008154253",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 161391,
+    "title": "una peli 161391",
+    "tags": [
+      "classic",
+      "tag 161391"
+    ]
+  },
+  {
+    "id": 207007,
+    "title": "otra peli un poco más divertida",
+    "tags": [
+      "tag 161391"
+    ]
+  },
+  {
+    "id": 190581,
+    "title": "title 137713190581",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 203285,
+    "title": "title 137713203285",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 144570,
+    "title": "title 160359144570",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 191703,
+    "title": "title 160359191703",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 185190,
+    "title": "una peli 185190",
+    "tags": [
+      "classic",
+      "tag 185190"
+    ]
+  },
+  {
+    "id": 165881,
+    "title": "otra peli un poco más divertida",
+    "tags": [
+      "tag 185190"
+    ]
+  },
+  {
+    "id": 167192,
+    "title": "title 132985167192",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 213310,
+    "title": "title 132985213310",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 209356,
+    "title": "title 198210209356",
+    "tags": [
+      "tt",
+      "rr"
+    ]
+  },
+  {
+    "id": 164030,
+    "title": "title 198210164030",
+    "tags": [
+      "yy",
+      "uu"
+    ]
+  },
+  {
+    "id": 223855,
+    "title": "una peli 223855",
+    "tags": [
+      "classic",
+      "tag 223855"
+    ]
+  },
+  {
+    "id": 209965,
+    "title": "otra peli un poco más divertida",
+    "tags": [
+      "tag 223855"
+    ]
+  }
+]
